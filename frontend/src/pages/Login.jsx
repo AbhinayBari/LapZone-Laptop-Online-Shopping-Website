@@ -26,7 +26,7 @@ function Login() {
 
         try {
             const response = await axios.post(
-                "http://localhost:5100/api/user/login",
+                "https://lapzone-laptop-online-shopping-website.onrender.com",
                 loginInfo
             );
 

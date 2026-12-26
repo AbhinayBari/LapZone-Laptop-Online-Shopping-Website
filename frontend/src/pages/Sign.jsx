@@ -27,7 +27,7 @@ function Signup() {
 
         try {
             const response = await axios.post(
-                "http://localhost:5100/api/user/register",
+                "https://lapzone-laptop-online-shopping-website.onrender.com",
                 signupInfo
             );
 
