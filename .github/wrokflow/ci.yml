@@ -1,0 +1,41 @@
+
+name: LapZone CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Frontend Install
+        run: |
+          cd frontend
+          npm install
+
+      - name: Frontend Build
+        run: |
+          cd frontend
+          npm run build
+
+      - name: Backend Install
+        run: |
+          cd backend
+          npm install
+
+      - name: Backend Syntax Check
+        run: |
+          cd backend
+          node --check server.js
