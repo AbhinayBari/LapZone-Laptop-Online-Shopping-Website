@@ -14,7 +14,7 @@ function Home() {
             Choose your perfect laptop with Asus LapZone.
           </p>
 
-          <Link to="/laptops" className="explore-btn">Explore Laptops</Link>
+          <Link to="/laptops" className="explore-btn">Find Laptops</Link>
         </div>
       </div>
     </section>
